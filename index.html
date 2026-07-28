@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prince Rauniyar — Network &amp; Cybersecurity</title>
+<meta name="description" content="Prince Rauniyar — BCS student in Network Technology &amp; Cybersecurity at Texas College of Management &amp; IT, Kathmandu. Aspiring Network Security Engineer looking for an internship.">
+<meta name="author" content="Prince Rauniyar">
+<meta name="theme-color" content="#0B8A5C">
+
+<!-- Show the cinematic intro once per browser session, without a repeat-view flash. -->
+<script>
+  try {
+    if (sessionStorage.getItem('pr-portfolio-intro-v3') === '1' && !/[?&]intro=1(?:&|$)/.test(location.search)) {
+      document.documentElement.classList.add('intro-seen');
+    }
+  } catch (error) { /* Storage can be unavailable in strict privacy modes. */ }
+</script>
+
+<!-- Social preview -->
+<meta property="og:title" content="Prince Rauniyar — Network &amp; Cybersecurity">
+<meta property="og:description" content="Aspiring Network Security Engineer &amp; Cybersecurity Analyst. Kathmandu, Nepal.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/profile.jpg">
+
+<!-- Icons -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230B8A5C'/><text x='50' y='68' font-family='monospace' font-size='46' font-weight='700' text-anchor='middle' fill='%23F1F6F1'>PR</text></svg>">
+<link rel="apple-touch-icon" href="images/logo.png">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/certificates.css">
+
+<!-- Without JS the boot overlay would never lift, so remove it -->
+<noscript><style>
+  .boot{display:none}
+  body.is-booting{overflow:auto;height:auto}
+  .hero .badge,.hero .role,.hero .lead,.hero-cta,.hero-facts,.hero-visual,
+  .rv,.rv-l,.rv-r,.rv-s,.rv-b,.pill,.courses li{opacity:1;transform:none;filter:none}
+  .ln>i{transform:none}
+  .aurora,.motes,.probe-tail{display:none}
+</style></noscript>
+</head>
+
+<body class="is-booting">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============================================================
+     THE INTRO
+     Brackets draw, the mark lands, the name rises letter by letter,
+     the handshake completes, then six panels lift the room away.
+     Runs for about three seconds. "Skip intro" is always available.
+     ============================================================ -->
+<div class="boot" id="boot">
+
+  <!-- six panels: the backdrop now, the exit at the end -->
+  <div class="boot-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <div class="boot-atmos" aria-hidden="true">
+    <div class="boot-grid"></div>
+    <div class="boot-rgb-cloud"></div>
+    <div class="boot-sweep"></div>
+
+    <!-- A live route map behind the mark: packets travel between nodes
+         while the handshake completes. Pure SVG, so it stays sharp. -->
+    <svg class="boot-route-map" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="bootRouteGradient" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#12E08C"/>
+          <stop offset=".28" stop-color="#22C9F2"/>
+          <stop offset=".56" stop-color="#8B6BFF"/>
+          <stop offset=".8" stop-color="#FF5C9A"/>
+          <stop offset="1" stop-color="#C6F24A"/>
+        </linearGradient>
+        <filter id="bootNodeGlow" x="-100%" y="-100%" width="300%" height="300%">
+          <feGaussianBlur stdDeviation="4" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <path id="routeA" d="M70 150 C250 90 310 260 486 230 S760 90 1120 178"/>
+        <path id="routeB" d="M95 590 C270 510 372 660 560 520 S870 390 1140 560"/>
+        <path id="routeC" d="M170 365 C340 300 410 430 600 360 S860 250 1040 330"/>
+      </defs>
+      <g class="boot-route-lines">
+        <use href="#routeA"/><use href="#routeB"/><use href="#routeC"/>
+      </g>
+      <g class="boot-route-nodes" filter="url(#bootNodeGlow)">
+        <circle cx="70" cy="150" r="4"/><circle cx="486" cy="230" r="4"/><circle cx="1120" cy="178" r="4"/>
+        <circle cx="95" cy="590" r="4"/><circle cx="560" cy="520" r="4"/><circle cx="1140" cy="560" r="4"/>
+        <circle cx="170" cy="365" r="4"/><circle cx="600" cy="360" r="4"/><circle cx="1040" cy="330" r="4"/>
+      </g>
+      <g class="boot-route-packets" filter="url(#bootNodeGlow)">
+        <circle r="5"><animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#routeA"/></animateMotion></circle>
+        <circle r="4"><animateMotion dur="5.1s" begin="-1.8s" repeatCount="indefinite"><mpath href="#routeB"/></animateMotion></circle>
+        <circle r="4"><animateMotion dur="3.8s" begin="-2.4s" repeatCount="indefinite"><mpath href="#routeC"/></animateMotion></circle>
+      </g>
+    </svg>
+
+    <div class="boot-vig"></div>
+    <div class="boot-motes" id="bootMotes"></div>
+    <div class="boot-corner"><i></i><i></i><i></i><i></i></div>
+    <div class="boot-sys boot-sys-a"><i></i> secure channel</div>
+    <div class="boot-sys boot-sys-b">KTM / NP <i></i></div>
+  </div>
+
+  <div class="boot-in">
+    <div class="bstage">
+      <div class="b-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="bmark" aria-hidden="true"><b>PR</b></div>
+    </div>
+
+    <div class="bword" id="bootWord" role="img" aria-label="Prince Rauniyar"></div>
+    <p class="btag">Network &middot; Cybersecurity</p>
+
+    <div class="bbar-wrap">
+      <div class="bbar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bootBar">
+        <i id="bootFill"></i>
+      </div>
+      <div class="bmeta">
+        <span class="stage" id="bootStage">Opening route</span>
+        <span class="pct"><b id="bootPct">0</b>%</span>
+      </div>
+    </div>
+
+    <div class="hs" aria-hidden="true">
+      <p><b>&rarr; SYN</b> &nbsp;&nbsp;&nbsp;&nbsp;opening route to prince-rauniyar</p>
+      <p><b>&larr; SYN-ACK</b> host reachable &middot; 3 hops</p>
+      <p><b>&rarr; ACK</b> &nbsp;&nbsp;&nbsp;&nbsp;connection established</p>
+    </div>
+  </div>
+
+  <button class="boot-skip" id="bootSkip">Skip intro</button>
+</div>
+
+<!-- ============================================================
+     AMBIENT LAYERS
+     ============================================================ -->
+<div class="ambient" aria-hidden="true">
+  <div class="aurora"></div>
+  <div class="grid-bg"></div>
+  <div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
+  <div class="floaters"><i class="f1"></i><i class="f2"></i><i class="f3"></i></div>
+  <div class="motes" id="motes"></div>
+  <div class="scanline"></div>
+</div>
+
+<!-- Subtle spectrum rails stay at the viewport edge after the intro.
+     They are intentionally faint so the content remains the focus. -->
+<div class="rgb-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<!-- Cursor light: two soft spectrum layers, five trailing beads,
+     a ring and a dot. Each one lags the pointer by a different amount. -->
+<span class="probe-glow" id="probeGlow" aria-hidden="true"></span>
+<span class="probe-halo" id="probeHalo" aria-hidden="true"></span>
+<div class="probe-tail" id="probeTail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<span class="probe-ring" id="probeRing" aria-hidden="true"></span>
+<span class="probe-dot" id="probeDot" aria-hidden="true"></span>
+
+<!-- Scroll rail -->
+<div class="rail" aria-hidden="true"><i id="railFill"></i></div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="Prince Rauniyar — home">
+      <span class="brand-mark">PR</span>
+      <span class="brand-txt"><b>Prince Rauniyar</b><span>Network &middot; Security</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Sections">
+      <span class="nav-pill" id="navPill" aria-hidden="true"></span>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-act">
+      <button class="tgl" id="themeBtn" aria-label="Switch to dark mode" title="Switch theme">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>
+      </button>
+      <a href="#contact" class="btn btn-1 btn-sm" style="display:none" id="navHire"><span>Hire me</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<nav class="sheet" id="sheet" aria-label="Mobile menu">
+  <a href="#about"><em>hop 01</em> About</a>
+  <a href="#skills"><em>hop 02</em> Skills</a>
+  <a href="#education"><em>hop 03</em> Education</a>
+  <a href="#certifications"><em>hop 04</em> Certifications</a>
+  <a href="#learning"><em>hop 05</em> Learning</a>
+  <a href="#contact"><em>hop 06</em> Contact</a>
+</nav>
+
+<div id="app">
+<main id="main">
+<span id="top"></span>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="badge"><span class="pulse"></span> Open to internships &middot; Kathmandu</span>
+      <h1 class="h-xl">
+        <span class="ln"><i>Prince</i></span>
+        <span class="ln"><i>Rauniyar</i></span>
+      </h1>
+      <p class="role"><span class="arrow">&gt;</span> <span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+      <p class="lead">
+        BCS student in Network Technology &amp; Cybersecurity, building real skills the practical way:
+        lab topologies, hardened servers, and a lot of curiosity. I want to keep networks
+        running and keep attackers out.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-1"><span>Let's work together</span> <svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+        <a href="#skills" class="btn btn-2"><span>See my skills</span></a>
+      </div>
+      <div class="hero-facts">
+        <span class="fact"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg> Kathmandu, Nepal</span>
+        <span class="fact"><svg viewBox="0 0 24 24"><path d="M3 8l9-4.5L21 8l-9 4.5L3 8z"/><path d="M7 10.5V16c0 1.7 2.2 3 5 3s5-1.3 5-3v-5.5"/></svg> BCS &middot; Semester 4</span>
+        <span class="fact"><svg viewBox="0 0 24 24"><rect x="3.5" y="10.5" width="17" height="10" rx="2.4"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg> CCNA &amp; Security+ trained</span>
+      </div>
+    </div>
+
+    <div class="hero-vis-wrap" data-parallax="0.05">
+      <div class="hero-visual" id="heroVisual">
+        <svg class="net" viewBox="0 0 400 460" aria-hidden="true">
+          <defs>
+            <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+              <circle cx="1.6" cy="1.6" r="1.1" fill="var(--line)"/>
+            </pattern>
+            <path id="p1" d="M14 74 C 96 96, 62 168, 138 196"/>
+            <path id="p2" d="M388 186 C 322 214, 352 268, 286 288"/>
+            <path id="p3" d="M18 418 C 92 396, 78 330, 152 306"/>
+            <path id="p4" d="M370 420 C 300 404, 320 344, 262 330"/>
+          </defs>
+          <rect x="0" y="0" width="400" height="460" fill="url(#dots)" opacity=".55"/>
+          <use href="#p1" class="link"/>
+          <use href="#p2" class="link"/>
+          <use href="#p3" class="link"/>
+          <use href="#p4" class="link"/>
+          <circle class="pkt" r="3.4"><animateMotion dur="4.6s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+          <circle class="pkt g" r="3.4"><animateMotion dur="5.8s" begin="1.2s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+          <circle class="pkt c" r="3.4"><animateMotion dur="5.2s" begin="2.4s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+          <circle class="pkt v" r="3.4"><animateMotion dur="6.4s" begin="0.6s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+        </svg>
+        <div class="ring-2" aria-hidden="true"></div>
+        <div class="ring" aria-hidden="true"></div>
+        <figure class="portrait">
+          <img id="shot" src="images/profile.jpg" alt="Portrait of Prince Rauniyar" width="720" height="900"
+               onerror="this.style.display='none';this.parentNode.querySelector('.fb').style.display='grid'">
+          <span class="tint" aria-hidden="true"></span>
+          <span class="wash" aria-hidden="true"></span>
+          <span class="fb" aria-hidden="true">PR</span>
+        </figure>
+        <span class="chip c1"><b></b> Cisco Packet Tracer</span>
+        <span class="chip c2"><b></b> Kali Linux</span>
+        <span class="chip c3"><b></b> Blue Team / SOC</span>
+        <span class="chip c4"><b></b> Available now</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MARQUEE — the skill index, always moving
+     ============================================================ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <div>
+      <span>Cyber Security</span><span>Networking</span><span>Ethical Hacking</span><span>Web Developer</span>
+      <span>Portfolio</span><span>Prince Rauniyar</span><span>TCP/IP</span><span>Routing &amp; Switching</span><span>VLAN</span><span>Subnetting</span>
+      <span>OSPF</span><span>MPLS</span><span>DNS</span><span>DHCP</span><span>NAT</span>
+      <span>IPv4 / IPv6</span><span>Packet Tracer</span><span>VAPT</span><span>System Hardening</span>
+      <span>Ethical Hacking</span><span>Blue Team</span><span>Kali Linux</span><span>Windows Server</span>
+      <span>Python</span><span>Git</span>
+    </div>
+    <div>
+      <span>Cyber Security</span><span>Networking</span><span>Ethical Hacking</span><span>Web Developer</span>
+      <span>Portfolio</span><span>Prince Rauniyar</span><span>TCP/IP</span><span>Routing &amp; Switching</span><span>VLAN</span><span>Subnetting</span>
+      <span>OSPF</span><span>MPLS</span><span>DNS</span><span>DHCP</span><span>NAT</span>
+      <span>IPv4 / IPv6</span><span>Packet Tracer</span><span>VAPT</span><span>System Hardening</span>
+      <span>Ethical Hacking</span><span>Blue Team</span><span>Kali Linux</span><span>Windows Server</span>
+      <span>Python</span><span>Git</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     STATS
+     ============================================================ -->
+<section class="strip">
+  <div class="wrap strip-in">
+    <div class="stat rv"><b data-count="4">0</b><span>Semester in progress</span></div>
+    <div class="stat rv" style="--d:90ms"><b data-count="5">0</b><span>Certifications</span></div>
+    <div class="stat rv" style="--d:180ms"><b data-count="19">0</b><span>Relevant courses</span></div>
+    <div class="stat rv" style="--d:270ms"><b>Open</b><span>To internships</span></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT — hop 01
+     ============================================================ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <span class="eyebrow"><i class="hop">hop 01</i><span class="tag">About</span></span>
+      <h2 class="h-lg" data-split>The short version</h2>
+    </header>
+    <div class="about-grid">
+      <div class="about-copy rv-l">
+        <p class="big">I'm studying <em>networks and security</em> at Texas College of Management &amp; IT in Kathmandu &mdash; and learning most of it with my hands on a keyboard.</p>
+        <p>My degree is a Bachelor of Computer Science with a specialisation in Network Technology &amp; Cybersecurity. Coursework gives me the theory: TCP/IP, routing, OSPF, MPLS, server administration, security law. My own lab gives me the practice.</p>
+        <p>On a normal evening I'm building topologies in Packet Tracer, breaking and then hardening a Windows Server VM, or working through a vulnerability assessment on a machine I set up to be broken. I like the moment a problem stops being abstract.</p>
+        <p>Right now I'm looking for an internship in networking or cybersecurity &mdash; somewhere I can be useful, ask good questions, and learn from people who do this every day.</p>
+      </div>
+      <div data-parallax="0.045">
+        <div class="notes">
+          <div class="note rv-r lit edge" style="--d:60ms">
+            <span class="note-ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg></span>
+            <div><h4>Networks first</h4><p>Routing, switching, VLANs and subnetting are where I'm most confident &mdash; and where I keep going deeper.</p></div>
+          </div>
+          <div class="note rv-r lit edge" style="--d:130ms">
+            <span class="note-ic"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9.2 12.2l2 2 3.6-3.9"/></svg></span>
+            <div><h4>Both sides of the fence</h4><p>Ethical hacking and VAPT to find the gaps; blue team and system hardening to close them.</p></div>
+          </div>
+          <div class="note rv-r lit edge" style="--d:200ms">
+            <span class="note-ic"><svg viewBox="0 0 24 24"><path d="M9 18l-5-6 5-6M15 6l5 6-5 6"/></svg></span>
+            <div><h4>I build my own labs</h4><p>VMware and VirtualBox, Kali and Windows Server, then Git to keep track of what I tried.</p></div>
+          </div>
+          <div class="note rv-r lit edge" style="--d:270ms">
+            <span class="note-ic"><svg viewBox="0 0 24 24"><path d="M12 4v4M12 16v4M4 12h4M16 12h4"/><circle cx="12" cy="12" r="3.2"/></svg></span>
+            <div><h4>Still learning, on purpose</h4><p>Enterprise networking, cloud security and SOC operations are on my list for this year.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SKILLS — hop 02
+     ============================================================ -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <span class="eyebrow"><i class="hop">hop 02</i><span class="tag">Technical skills</span></span>
+      <h2 class="h-lg" data-split>What I can already work with</h2>
+      <p class="lead sec-sub">Grouped the way I actually use them &mdash; the network underneath, the security on top, the code that automates it and the systems it all runs on.</p>
+    </header>
+    <div data-parallax="0.025">
+      <div class="skills">
+        <article class="sk rv-s lit edge" data-tilt>
+          <div class="sk-top">
+            <span class="sk-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="5" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="4" cy="19" r="2"/><circle cx="20" cy="19" r="2"/><path d="M6 6.4l3.6 3.6M18 6.4l-3.6 3.6M6 17.6l3.6-3.6M18 17.6l-3.6-3.6"/></svg></span>
+            <div><h3>Networking</h3><em>12 areas</em></div>
+          </div>
+          <div class="pills">
+            <span class="pill">TCP/IP</span><span class="pill">Routing &amp; Switching</span><span class="pill">VLAN</span>
+            <span class="pill">Subnetting</span><span class="pill">OSPF</span><span class="pill">MPLS</span>
+            <span class="pill">DNS</span><span class="pill">DHCP</span><span class="pill">NAT</span>
+            <span class="pill">IPv4 / IPv6</span><span class="pill">Wireless Networking</span><span class="pill">Cisco Packet Tracer</span>
+          </div>
+        </article>
+
+        <article class="sk rv-s lit edge" style="--d:90ms" data-tilt>
+          <div class="sk-top">
+            <span class="sk-ic"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M12 9.6v3.2M12 15.6h.01"/></svg></span>
+            <div><h3>Cybersecurity</h3><em>8 areas</em></div>
+          </div>
+          <div class="pills">
+            <span class="pill">VAPT</span><span class="pill">Threat Analysis</span><span class="pill">System Hardening</span>
+            <span class="pill">Ethical Hacking</span><span class="pill">Web Security</span><span class="pill">Network Security</span>
+            <span class="pill">Security Auditing</span><span class="pill">Blue Team Fundamentals</span>
+          </div>
+        </article>
+
+        <article class="sk rv-s lit edge" style="--d:180ms" data-tilt>
+          <div class="sk-top">
+            <span class="sk-ic"><svg viewBox="0 0 24 24"><path d="M8.5 17.5L3.8 12l4.7-5.5M15.5 6.5L20.2 12l-4.7 5.5M13.6 4.5l-3.2 15"/></svg></span>
+            <div><h3>Programming</h3><em>7 languages</em></div>
+          </div>
+          <div class="pills">
+            <span class="pill">C</span><span class="pill">Python</span><span class="pill">Java</span>
+            <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span><span class="pill">SQL</span>
+          </div>
+        </article>
+
+        <article class="sk rv-s lit edge" style="--d:270ms" data-tilt>
+          <div class="sk-top">
+            <span class="sk-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg></span>
+            <div><h3>Systems &amp; tools</h3><em>9 tools</em></div>
+          </div>
+          <div class="pills">
+            <span class="pill">Windows</span><span class="pill">Windows Server</span><span class="pill">Linux</span>
+            <span class="pill">Kali Linux</span><span class="pill">VMware</span><span class="pill">VirtualBox</span>
+            <span class="pill">Git &amp; GitHub</span><span class="pill">VS Code</span><span class="pill">Eclipse IDE</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     EDUCATION — hop 03
+     ============================================================ -->
+<section class="section" id="education">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <span class="eyebrow"><i class="hop">hop 03</i><span class="tag">Education</span></span>
+      <h2 class="h-lg" data-split>Where I'm training</h2>
+    </header>
+    <div class="edu-grid">
+      <div class="route rv-l">
+        <div class="hopcard">
+          <span class="when">2023 &rarr; present</span>
+          <h3>Bachelor of Computer Science (BCS)</h3>
+          <p class="where"><a href="https://texascollege.edu.np/" target="_blank" rel="noopener noreferrer">Texas College of Management &amp; IT</a>, Kathmandu</p>
+          <p class="spec">Specialisation: Network Technology &amp; Cybersecurity</p>
+          <span class="status"><span class="pulse"></span> Currently studying &middot; 2nd year, 4th semester</span>
+        </div>
+      </div>
+      <div data-parallax="0.03">
+        <div class="rv" style="--d:120ms">
+          <div class="course-head">
+            <h4>Relevant coursework</h4><span>19 subjects</span>
+          </div>
+          <ul class="courses">
+            <li><i>&rsaquo;</i> Computer Networks</li>
+            <li><i>&rsaquo;</i> Advanced Computer Networks</li>
+            <li><i>&rsaquo;</i> CCNA</li>
+            <li><i>&rsaquo;</i> CompTIA Network+</li>
+            <li><i>&rsaquo;</i> CompTIA Security+</li>
+            <li><i>&rsaquo;</i> Ethical Hacking</li>
+            <li><i>&rsaquo;</i> Web Security</li>
+            <li><i>&rsaquo;</i> Security in Computing</li>
+            <li><i>&rsaquo;</i> Windows Server</li>
+            <li><i>&rsaquo;</i> Wireless Communication</li>
+            <li><i>&rsaquo;</i> Software Engineering</li>
+            <li><i>&rsaquo;</i> Database Management Systems</li>
+            <li><i>&rsaquo;</i> Operating Systems</li>
+            <li><i>&rsaquo;</i> Object-Oriented Programming</li>
+            <li><i>&rsaquo;</i> Python Programming</li>
+            <li><i>&rsaquo;</i> C Programming</li>
+            <li><i>&rsaquo;</i> Cyber Security Law &amp; Policy</li>
+            <li><i>&rsaquo;</i> Information Systems Audit</li>
+            <li><i>&rsaquo;</i> System Analysis &amp; Design</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CERTIFICATIONS — hop 04
+     ============================================================ -->
+<section class="section" id="certifications">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <span class="eyebrow"><i class="hop">hop 04</i><span class="tag">Certifications</span></span>
+      <h2 class="h-lg" data-split>Training I've completed</h2>
+    </header>
+    <div data-parallax="0.03">
+      <div class="certs">
+        <article class="cert cert-featured has-img rv-s lit edge">
+          <button class="cert-thumb cert-trigger" type="button"
+                  data-cert-src="images/cert-intro-to-networks.jpg"
+                  data-cert-title="CCNA: Introduction to Networks"
+                  data-cert-alt="CCNA: Introduction to Networks certificate awarded to Prince Rauniyar"
+                  aria-label="View CCNA: Introduction to Networks certificate">
+            <img src="images/cert-intro-to-networks-thumb.webp"
+                 alt="Thumbnail of the CCNA: Introduction to Networks certificate"
+                 width="760" height="515" loading="lazy" decoding="async">
+            <span class="cert-view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12s3.5-6.5 8-6.5S20 12 20 12s-3.5 6.5-8 6.5S4 12 4 12z"/><circle cx="12" cy="12" r="2.4"/></svg> View certificate</span>
+          </button>
+          <h3 class="cert-title">CCNA: Introduction to Networks</h3>
+          <p class="cert-org">Cisco Networking Academy &middot; Texas College of Management and IT</p>
+          <time class="cert-date" datetime="2025-07-30">30 Jul 2025</time>
+          <button class="cert-open cert-trigger" type="button"
+                  data-cert-src="images/cert-intro-to-networks.jpg"
+                  data-cert-title="CCNA: Introduction to Networks"
+                  data-cert-alt="CCNA: Introduction to Networks certificate awarded to Prince Rauniyar">
+            <span>View Certificate</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </article>
+
+        <article class="cert cert-featured has-img rv-s lit edge" style="--d:80ms">
+          <button class="cert-thumb cert-trigger" type="button"
+                  data-cert-src="images/cert-switching-routing-wireless.jpg"
+                  data-cert-title="CCNA: Switching, Routing, and Wireless Essentials"
+                  data-cert-alt="CCNA: Switching, Routing, and Wireless Essentials certificate awarded to Prince Rauniyar"
+                  aria-label="View CCNA: Switching, Routing, and Wireless Essentials certificate">
+            <img src="images/cert-switching-routing-wireless-thumb.webp"
+                 alt="Thumbnail of the CCNA: Switching, Routing, and Wireless Essentials certificate"
+                 width="760" height="515" loading="lazy" decoding="async">
+            <span class="cert-view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12s3.5-6.5 8-6.5S20 12 20 12s-3.5 6.5-8 6.5S4 12 4 12z"/><circle cx="12" cy="12" r="2.4"/></svg> View certificate</span>
+          </button>
+          <h3 class="cert-title">CCNA: Switching, Routing, and Wireless Essentials</h3>
+          <p class="cert-org">Cisco Networking Academy &middot; Texas College of Management and IT</p>
+          <time class="cert-date" datetime="2025-07-30">30 Jul 2025</time>
+          <button class="cert-open cert-trigger" type="button"
+                  data-cert-src="images/cert-switching-routing-wireless.jpg"
+                  data-cert-title="CCNA: Switching, Routing, and Wireless Essentials"
+                  data-cert-alt="CCNA: Switching, Routing, and Wireless Essentials certificate awarded to Prince Rauniyar">
+            <span>View Certificate</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </article>
+        <article class="cert rv-s lit edge" style="--d:160ms">
+          <span class="cert-ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg></span>
+          <em>CompTIA</em>
+          <h3>Network+ Training</h3>
+          <span class="kind">Training completed</span>
+        </article>
+        <article class="cert rv-s lit edge" style="--d:240ms">
+          <span class="cert-ic"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M9.2 12.2l2 2 3.6-3.9"/></svg></span>
+          <em>CompTIA</em>
+          <h3>Security+ Training</h3>
+          <span class="kind">Training completed</span>
+        </article>
+        <article class="cert rv-s lit edge" style="--d:320ms">
+          <span class="cert-ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-5 3 10 2.5-7 1.8 4h4.7"/></svg></span>
+          <em>Blue Team / SOC</em>
+          <h3>Certified Defensive Security Analyst</h3>
+          <span class="kind">Certified</span>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CURRENTLY LEARNING — hop 05
+     ============================================================ -->
+<section class="section" id="learning">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <span class="eyebrow"><i class="hop">hop 05</i><span class="tag">Currently learning</span></span>
+      <h2 class="h-lg" data-split>Open in another tab right now</h2>
+    </header>
+    <div data-parallax="0.035">
+      <div class="learn">
+        <div class="lrn rv-s lit edge"><h4>Enterprise Networking</h4><p class="state"><i></i> In progress</p><span class="track"><i></i></span></div>
+        <div class="lrn rv-s lit edge" style="--d:70ms"><h4>Advanced Cybersecurity</h4><p class="state"><i></i> In progress</p><span class="track"><i></i></span></div>
+        <div class="lrn rv-s lit edge" style="--d:140ms"><h4>Windows Server Administration</h4><p class="state"><i></i> In progress</p><span class="track"><i></i></span></div>
+        <div class="lrn rv-s lit edge" style="--d:210ms"><h4>Blue Team &amp; SOC Operations</h4><p class="state"><i></i> In progress</p><span class="track"><i></i></span></div>
+        <div class="lrn rv-s lit edge" style="--d:280ms"><h4>Cloud Security</h4><p class="state"><i></i> In progress</p><span class="track"><i></i></span></div>
+        <div class="lrn rv-s lit edge" style="--d:350ms"><h4>Penetration Testing</h4><p class="state"><i></i> In progress</p><span class="track"><i></i></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     OBJECTIVE
+     ============================================================ -->
+<section class="section" id="objective" style="padding-top:0">
+  <div class="wrap">
+    <div data-parallax="0.04">
+      <div class="obj rv-b">
+        <div class="obj-in">
+          <span class="mono">Career objective</span>
+          <q>Seeking an internship in networking or cybersecurity where I can apply my academic knowledge, strengthen my practical skills, and contribute to real IT and security work &mdash; while I keep learning and growing.</q>
+          <div class="obj-cta">
+            <a href="#contact" class="btn btn-w"><span>Get in touch</span> <svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+            <a href="tel:+9779861465153" class="btn btn-o"><span>Call +977 9861465153</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT — hop 06
+     ============================================================ -->
+<section class="section" id="contact" style="padding-top:clamp(50px,7vw,90px)">
+  <div class="wrap">
+    <header class="sec-head rv">
+      <span class="eyebrow"><i class="hop">hop 06</i><span class="tag">Contact</span></span>
+      <h2 class="h-lg" data-split>Say hello</h2>
+      <p class="lead sec-sub">If you have an internship, a project, or just a question about something in my lab &mdash; I'd be glad to hear from you. I reply the same day.</p>
+    </header>
+    <div class="contact-grid">
+      <div class="cards">
+        <!-- ============ EDIT YOUR DETAILS IN js/script.js (CONFIG) ============ -->
+        <div class="card rv-l lit edge">
+          <span class="card-ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <span class="card-tx"><em>Location</em><b>Kathmandu, Nepal</b></span>
+        </div>
+        <div class="card rv-l lit edge" style="--d:70ms">
+          <span class="card-ic"><svg viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.6 4-2 1.4a11 11 0 0 0 6 6l1.4-2 4 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg></span>
+          <span class="card-tx"><em>Phone</em><b><a href="tel:+9779861465153">+977 9861465153</a></b></span>
+          <button class="copy" data-copy="+9779861465153" aria-label="Copy phone number"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5.5H6a1.5 1.5 0 0 0-1.5 1.5v9"/></svg></button>
+        </div>
+        <div class="card rv-l lit edge" style="--d:140ms">
+          <span class="card-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.4"/><path d="M3.6 6.6L12 13l8.4-6.4"/></svg></span>
+          <span class="card-tx"><em>Email</em><b><a href="mailto:princerauniyar097@gmail.com" id="emailLink">princerauniyar097@gmail.com</a></b></span>
+          <button class="copy" id="emailCopy" data-copy="princerauniyar097@gmail.com" aria-label="Copy email address"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5.5H6a1.5 1.5 0 0 0-1.5 1.5v9"/></svg></button>
+        </div>
+        <a class="card rv-l lit edge" style="--d:210ms" id="ghLink" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">
+          <span class="card-ic"><svg viewBox="0 0 24 24"><path d="M9 19.5c-4 1.2-4-2.2-5.5-2.7M15 21v-3.4c0-1 .1-1.4-.5-2 2.3-.3 4.4-1.2 4.4-5a4 4 0 0 0-1.1-2.8 3.7 3.7 0 0 0-.1-2.8s-1.2-.4-3.7 1.4a9.3 9.3 0 0 0-5 0C6.5 3.9 5.3 4.3 5.3 4.3a3.7 3.7 0 0 0-.1 2.8A4 4 0 0 0 4 9.9c0 3.8 2.1 4.7 4.4 5-.6.6-.6 1.2-.5 2V21"/></svg></span>
+          <span class="card-tx"><em>GitHub</em><b id="ghText">github.com/your-username</b></span>
+          <span class="copy" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg></span>
+        </a>
+        <a class="card rv-l lit edge" style="--d:280ms" id="liLink" href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer">
+          <span class="card-ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2.4"/><path d="M7.5 10.5V17M7.5 7.6v.01M11.5 17v-3.6a2.4 2.4 0 0 1 4.8 0V17"/></svg></span>
+          <span class="card-tx"><em>LinkedIn</em><b id="liText">linkedin.com/in/your-profile</b></span>
+          <span class="copy" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg></span>
+        </a>
+      </div>
+
+      <div data-parallax="0.05">
+        <form class="form rv-r lit edge" style="--d:100ms" id="contactForm"
+              action="https://formsubmit.co/princerauniyar097@gmail.com" method="POST" novalidate>
+          <h3>Send me a message</h3>
+          <p>Complete the form and press <strong>Send message</strong>. No email app will open.</p>
+
+          <input type="hidden" name="_subject" value="New message from Prince Rauniyar portfolio">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="field" id="fieldName">
+            <label for="fName">Your name <span aria-hidden="true">*</span></label>
+            <input id="fName" name="name" type="text" placeholder="e.g. Sita Sharma" autocomplete="name"
+                   required minlength="2" maxlength="80" aria-describedby="fNameError">
+            <small class="field-error" id="fNameError" aria-live="polite"></small>
+          </div>
+          <div class="field" id="fieldEmail">
+            <label for="fFrom">Your email <span aria-hidden="true">*</span></label>
+            <input id="fFrom" name="email" type="email" placeholder="you@company.com" autocomplete="email"
+                   inputmode="email" required maxlength="120" aria-describedby="fFromError">
+            <small class="field-error" id="fFromError" aria-live="polite"></small>
+          </div>
+          <div class="field" id="fieldPhone">
+            <label for="fPhone">Mobile number <span aria-hidden="true">*</span></label>
+            <input id="fPhone" name="phone" type="tel" placeholder="e.g. +977 98XXXXXXXX" autocomplete="tel"
+                   inputmode="tel" required maxlength="20" aria-describedby="fPhoneError">
+            <small class="field-error" id="fPhoneError" aria-live="polite"></small>
+          </div>
+          <div class="field" id="fieldMessage">
+            <label for="fMsg">Message <span aria-hidden="true">*</span></label>
+            <textarea id="fMsg" name="message" rows="5" placeholder="Hi Prince, we have an internship opening for..."
+                      required minlength="10" maxlength="3000" aria-describedby="fMsgError"></textarea>
+            <small class="field-error" id="fMsgError" aria-live="polite"></small>
+          </div>
+          <button class="btn btn-1 send-message" id="sendBtn" type="submit">
+            <span class="send-label">Send message</span>
+            <span class="send-spinner" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="foot">
+  <div class="wrap foot-in rv-b">
+    <p><b>Prince Rauniyar</b> &mdash; Network &amp; Cybersecurity &middot; Kathmandu, Nepal</p>
+    <div class="foot-links">
+      <a href="#top">Back to top</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p>&copy; <span id="yr">2026</span> &middot; Designed &amp; built by me</p>
+  </div>
+</footer>
+</div><!-- /#app -->
+
+<!-- Certificate lightbox: full-resolution files load only after a visitor clicks. -->
+<div class="certificate-modal" id="certificateModal" aria-hidden="true">
+  <div class="certificate-modal__backdrop" data-cert-close></div>
+  <div class="certificate-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="certificateModalTitle" tabindex="-1">
+    <h2 class="visually-hidden" id="certificateModalTitle">Certificate preview</h2>
+    <button class="certificate-modal__close" type="button" data-cert-close aria-label="Close certificate preview">&times;</button>
+    <div class="certificate-modal__stage">
+      <span class="certificate-modal__loader" aria-hidden="true"></span>
+      <img id="certificateModalImage" alt="" decoding="async">
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span id="toastMsg">Copied</span></div>
+<button class="top" id="topBtn" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<!-- Scripts -->
+<script src="js/script.js"></script>
+<script src="js/certificates.js"></script>
+</body>
+</html>
